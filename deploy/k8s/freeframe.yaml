@@ -430,6 +430,9 @@ spec:
       app.kubernetes.io/name: freeframe-api
   template:
     metadata:
+      annotations:
+        # Tracing: the OpenTelemetry Operator adds the Python agent at pod start and sends to SigNoz.
+        instrumentation.opentelemetry.io/inject-python: "signoz/default"
       labels:
         app.kubernetes.io/name: freeframe-api
     spec:
@@ -512,6 +515,9 @@ spec:
       app.kubernetes.io/name: freeframe-worker
   template:
     metadata:
+      annotations:
+        # Tracing: the OpenTelemetry Operator adds the Python agent at pod start and sends to SigNoz.
+        instrumentation.opentelemetry.io/inject-python: "signoz/default"
       labels:
         app.kubernetes.io/name: freeframe-worker
     spec:
