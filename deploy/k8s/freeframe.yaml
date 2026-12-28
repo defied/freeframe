@@ -154,6 +154,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   strategy:
     type: Recreate
   selector:
@@ -227,6 +228,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   strategy:
     type: Recreate
   selector:
@@ -302,6 +304,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   strategy:
     type: Recreate
   selector:
@@ -425,6 +428,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-api
@@ -510,6 +514,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-worker
@@ -555,6 +560,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-email-worker
@@ -597,6 +603,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-maintenance-worker
@@ -639,6 +646,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-beat
@@ -681,6 +689,7 @@ metadata:
     app.kubernetes.io/part-of: freeframe
 spec:
   replicas: 1
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: freeframe-web
